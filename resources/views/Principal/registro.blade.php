@@ -70,7 +70,7 @@
     </div>
 
     <div class="hidden md:flex justify-center">
-      <img src="imagenes/Event.png" alt="Decoración de evento" class="rounded-3xl shadow-lg" />
+      <img src="Imagenes/Event.png" alt="Decoración de evento" class="rounded-3xl shadow-lg" />
     </div>
   </main>
 

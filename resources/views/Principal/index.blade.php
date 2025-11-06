@@ -17,7 +17,7 @@
       <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
         <div class="flex flex-col items-center">
           <img
-            src="imagenes/boda.png"
+            src="Imagenes/boda.png"
             alt="Boda"
             class="rounded-2xl shadow-lg hover:scale-105 transition w-72 h-56 object-cover"
           />
@@ -33,7 +33,7 @@
         <!-- XV -->
         <div class="flex flex-col items-center">
           <img
-            src="imagenes/XV.png"
+            src="Imagenes/XV.png"
             alt="XV Años"
             class="rounded-2xl shadow-lg hover:scale-105 transition w-72 h-56 object-cover"
           />
@@ -48,7 +48,7 @@
 
         <div class="flex flex-col items-center">
           <img
-            src="imagenes/Infan.png"
+            src="Imagenes/Infan.png"
             alt="Fiestas Infantiles"
             class="rounded-2xl shadow-lg hover:scale-105 transition w-72 h-56 object-cover"
           />

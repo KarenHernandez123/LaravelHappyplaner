@@ -14,12 +14,12 @@
 </p>
 
 <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
-    <img src="{{ asset('imagenes/boda1.png') }}" class="rounded-xl shadow-lg hover:scale-105 transition cursor-pointer lightbox-image">
-    <img src="{{ asset('imagenes/boda2.png') }}" class="rounded-xl shadow-lg hover:scale-105 transition cursor-pointer lightbox-image">
-    <img src="{{ asset('imagenes/boda3.png') }}" class="rounded-xl shadow-lg hover:scale-105 transition cursor-pointer lightbox-image">
-    <img src="{{ asset('imagenes/boda4.png') }}" class="rounded-xl shadow-lg hover:scale-105 transition cursor-pointer lightbox-image">
-    <img src="{{ asset('imagenes/boda5.png') }}" class="rounded-xl shadow-lg hover:scale-105 transition cursor-pointer lightbox-image">
-    <img src="{{ asset('imagenes/boda6.png') }}" class="rounded-xl shadow-lg hover:scale-105 transition cursor-pointer lightbox-image">
+    <img src="{{ asset('Imagenes/boda1.png') }}" class="rounded-xl shadow-lg hover:scale-105 transition cursor-pointer lightbox-image">
+    <img src="{{ asset('Imagenes/boda2.png') }}" class="rounded-xl shadow-lg hover:scale-105 transition cursor-pointer lightbox-image">
+    <img src="{{ asset('Imagenes/boda3.png') }}" class="rounded-xl shadow-lg hover:scale-105 transition cursor-pointer lightbox-image">
+    <img src="{{ asset('Imagenes/boda4.png') }}" class="rounded-xl shadow-lg hover:scale-105 transition cursor-pointer lightbox-image">
+    <img src="{{ asset('Imagenes/boda5.png') }}" class="rounded-xl shadow-lg hover:scale-105 transition cursor-pointer lightbox-image">
+    <img src="{{ asset('Imagenes/boda6.png') }}" class="rounded-xl shadow-lg hover:scale-105 transition cursor-pointer lightbox-image">
 </div>
 
 <div class="text-center mt-12 max-w-3xl mx-auto text-gray-700 leading-relaxed">

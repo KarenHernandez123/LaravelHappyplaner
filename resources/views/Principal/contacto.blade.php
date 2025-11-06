@@ -55,7 +55,7 @@
 
       <div class="text-center md:text-left">
         <img
-          src="imagenes/contacto.png"
+          src="Imagenes/contacto.png"
           alt="Eventos elegantes"
           class="rounded-3xl shadow-lg mb-6"
         />

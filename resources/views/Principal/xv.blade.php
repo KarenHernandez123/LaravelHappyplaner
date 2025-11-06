@@ -36,22 +36,22 @@
 
       <div class="grid grid-cols-2 gap-4">
         <img
-          src="imagenes/xv4.png"
+          src="Imagenes/xv4.png"
           alt="XV 1"
           class="rounded-xl shadow-lg hover:scale-105 transition cursor-pointer lightbox-image"
         />
         <img
-          src="imagenes/xv2.png"
+          src="Imagenes/xv2.png"
           alt="XV 2"
           class="rounded-xl shadow-lg hover:scale-105 transition cursor-pointer lightbox-image"
         />
         <img
-          src="imagenes/xv1.png"
+          src="Imagenes/xv1.png"
           alt="XV 3"
           class="rounded-xl shadow-lg hover:scale-105 transition cursor-pointer lightbox-image"
         />
         <img
-          src="imagenes/xv3.png"
+          src="Imagenes/xv3.png"
           alt="XV 4"
           class="rounded-xl shadow-lg hover:scale-105 transition cursor-pointer lightbox-image"
         />

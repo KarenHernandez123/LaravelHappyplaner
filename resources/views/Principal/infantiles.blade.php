@@ -9,22 +9,22 @@
     >
       <div class="order-1 md:order-1 grid grid-cols-2 gap-4">
         <img
-          src="imagenes/infantil1.png"
+          src="Imagenes/infantil1.png"
           alt="Fiesta 1"
           class="rounded-xl shadow-lg hover:scale-105 transition cursor-pointer lightbox-image"
         />
         <img
-          src="imagenes/infantil4.png"
+          src="Imagenes/infantil4.png"
           alt="Fiesta 2"
           class="rounded-xl shadow-lg hover:scale-105 transition cursor-pointer lightbox-image"
         />
         <img
-          src="imagenes/infantil3.png"
+          src="Imagenes/infantil3.png"
           alt="Fiesta 3"
           class="rounded-xl shadow-lg hover:scale-105 transition cursor-pointer lightbox-image"
         />
         <img
-          src="imagenes/infantil2.png"
+          src="Imagenes/infantil2.png"
           alt="Fiesta 4"
           class="rounded-xl shadow-lg hover:scale-105 transition cursor-pointer lightbox-image"
         />
